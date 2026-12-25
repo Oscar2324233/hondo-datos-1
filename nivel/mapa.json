@@ -1,0 +1,602 @@
+{
+ "alange": {
+  "bol": [
+   "Guadiana",
+   "Alange"
+  ]
+ },
+ "alcollarin": {
+  "bol": [
+   "Guadiana",
+   "Alcollarín"
+  ]
+ },
+ "alcorlo": {
+  "bol": [
+   "Tajo",
+   "Alcorlo"
+  ]
+ },
+ "almoguera": {
+  "bol": [
+   "Tajo",
+   "Almoguera"
+  ]
+ },
+ "azutan": {
+  "bol": [
+   "Tajo",
+   "Azután"
+  ]
+ },
+ "banos": {
+  "bol": [
+   "Tajo",
+   "Baños"
+  ]
+ },
+ "belena": {
+  "bol": [
+   "Tajo",
+   "Beleña"
+  ]
+ },
+ "benageber": {
+  "bol": [
+   "Júcar",
+   "Benagéber"
+  ]
+ },
+ "bolarque": {
+  "bol": [
+   "Tajo",
+   "Bolarque"
+  ]
+ },
+ "boqueron": {
+  "bol": [
+   "Guadiana",
+   "Boquerón"
+  ]
+ },
+ "borbollon": {
+  "bol": [
+   "Tajo",
+   "Borbollon"
+  ]
+ },
+ "brovales": {
+  "bol": [
+   "Guadiana",
+   "Brovales"
+  ]
+ },
+ "buendia": {
+  "bol": [
+   "Tajo",
+   "Buendía"
+  ]
+ },
+ "burdalo": {
+  "bol": [
+   "Guadiana",
+   "Búrdalo"
+  ]
+ },
+ "burguillo": {
+  "bol": [
+   "Tajo",
+   "Burguillo - Puente Nuevo"
+  ]
+ },
+ "camarasa": {
+  "bol": [
+   "Ebro",
+   "Camarasa"
+  ]
+ },
+ "cancho-fresno": {
+  "bol": [
+   "Guadiana",
+   "Cancho del Fresno"
+  ]
+ },
+ "canelles": {
+  "bol": [
+   "Ebro",
+   "Canelles"
+  ]
+ },
+ "castrejon": {
+  "bol": [
+   "Tajo",
+   "Castrejón"
+  ]
+ },
+ "cazalegas": {
+  "bol": [
+   "Tajo",
+   "Cazalegas"
+  ]
+ },
+ "cijara": {
+  "bol": [
+   "Guadiana",
+   "Cijara"
+  ]
+ },
+ "contreras": {
+  "bol": [
+   "Júcar",
+   "Contreras"
+  ]
+ },
+ "cornalvo": {
+  "bol": [
+   "Guadiana",
+   "Cornalbo"
+  ]
+ },
+ "cubilar": {
+  "bol": [
+   "Guadiana",
+   "Cubilar"
+  ]
+ },
+ "el-atance": {
+  "bol": [
+   "Tajo",
+   "Atance, El"
+  ]
+ },
+ "el-atazar": {
+  "bol": [
+   "Tajo",
+   "Atazar, El"
+  ]
+ },
+ "el-castro": {
+  "bol": [
+   "Tajo",
+   "Castro, El"
+  ]
+ },
+ "el-pardo": {
+  "bol": [
+   "Tajo",
+   "Pardo, El"
+  ]
+ },
+ "el-vado": {
+  "bol": [
+   "Tajo",
+   "Vado, El"
+  ]
+ },
+ "el-villar": {
+  "bol": [
+   "Tajo",
+   "Villar, El"
+  ]
+ },
+ "encinarejo": {
+  "gq": "ENCINAREJO"
+ },
+ "entrepenas": {
+  "bol": [
+   "Tajo",
+   "Entrepeñas"
+  ]
+ },
+ "finisterre": {
+  "bol": [
+   "Tajo",
+   "Finisterre"
+  ]
+ },
+ "gabriel-y-galan": {
+  "bol": [
+   "Tajo",
+   "Gabriel y Galán"
+  ]
+ },
+ "garcia-sola": {
+  "bol": [
+   "Guadiana",
+   "García de Sola"
+  ]
+ },
+ "gargaligas": {
+  "bol": [
+   "Guadiana",
+   "Gargáligas"
+  ]
+ },
+ "gasset": {
+  "bol": [
+   "Guadiana",
+   "Gasset"
+  ]
+ },
+ "guadalmena": {
+  "bol": [
+   "Guadalquivir",
+   "Guadalmena"
+  ],
+  "gq": "GUADALMENA"
+ },
+ "guadiloba": {
+  "bol": [
+   "Tajo",
+   "Cáceres - Guadiloba"
+  ]
+ },
+ "guajaraz": {
+  "bol": [
+   "Tajo",
+   "Guajaraz"
+  ]
+ },
+ "guijo-granadilla": {
+  "bol": [
+   "Tajo",
+   "Guijo de Granadilla"
+  ]
+ },
+ "horno-tejero": {
+  "bol": [
+   "Guadiana",
+   "Horno Tejero"
+  ]
+ },
+ "jandula": {
+  "bol": [
+   "Guadalquivir",
+   "Jándula"
+  ],
+  "gq": "JÁNDULA"
+ },
+ "jerte-plasencia": {
+  "bol": [
+   "Tajo",
+   "Jerte - Plasencia"
+  ]
+ },
+ "la-acena": {
+  "bol": [
+   "Tajo",
+   "Aceña"
+  ]
+ },
+ "la-cabezuela": {
+  "bol": [
+   "Guadiana",
+   "La Cabezuela"
+  ]
+ },
+ "la-colada": {
+  "bol": [
+   "Guadiana",
+   "La Colada"
+  ]
+ },
+ "la-fernandina": {
+  "bol": [
+   "Guadalquivir",
+   "Fernandina, La"
+  ],
+  "gq": "FERNANDINA"
+ },
+ "la-jarosa": {
+  "bol": [
+   "Tajo",
+   "Jarosa, La"
+  ]
+ },
+ "la-tajera": {
+  "bol": [
+   "Tajo",
+   "Tajera, La"
+  ]
+ },
+ "los-canchales": {
+  "bol": [
+   "Guadiana",
+   "Canchales"
+  ]
+ },
+ "los-molinos": {
+  "bol": [
+   "Guadiana",
+   "Los Molinos"
+  ]
+ },
+ "molino-de-chincha": {
+  "bol": [
+   "Tajo",
+   "Molino de Chincha"
+  ]
+ },
+ "navacerrada": {
+  "bol": [
+   "Tajo",
+   "Navacerrada"
+  ]
+ },
+ "navalcan": {
+  "bol": [
+   "Tajo",
+   "Navalcán"
+  ]
+ },
+ "navallana": {
+  "bol": [
+   "Guadalquivir",
+   "San Rafael de Navallana"
+  ],
+  "gq": "SAN RAFAEL NAVALLANA"
+ },
+ "navamuno": {
+  "bol": [
+   "Tajo",
+   "Navamuño"
+  ]
+ },
+ "orellana": {
+  "bol": [
+   "Guadiana",
+   "Orellana"
+  ]
+ },
+ "palmaces": {
+  "bol": [
+   "Tajo",
+   "Pálmaces"
+  ]
+ },
+ "penarroya": {
+  "bol": [
+   "Guadiana",
+   "Peñarroya"
+  ]
+ },
+ "picadas": {
+  "bol": [
+   "Tajo",
+   "Picadas"
+  ]
+ },
+ "pinilla": {
+  "bol": [
+   "Tajo",
+   "Pinilla"
+  ]
+ },
+ "portaje": {
+  "bol": [
+   "Tajo",
+   "Portaje"
+  ]
+ },
+ "portina": {
+  "bol": [
+   "Tajo",
+   "Portiña, La"
+  ]
+ },
+ "proserpina": {
+  "bol": [
+   "Guadiana",
+   "Proserpina"
+  ]
+ },
+ "puentes-viejas": {
+  "bol": [
+   "Tajo",
+   "Puentes Viejas"
+  ]
+ },
+ "riosequillo": {
+  "bol": [
+   "Tajo",
+   "Riosequillo"
+  ]
+ },
+ "rivera-de-gata": {
+  "bol": [
+   "Tajo",
+   "Rivera de Gata"
+  ]
+ },
+ "rosarito": {
+  "bol": [
+   "Tajo",
+   "Rosarito"
+  ]
+ },
+ "ruecas": {
+  "bol": [
+   "Guadiana",
+   "Ruecas"
+  ]
+ },
+ "salor": {
+  "bol": [
+   "Tajo",
+   "Salor"
+  ]
+ },
+ "san-juan": {
+  "bol": [
+   "Tajo",
+   "San Juan"
+  ]
+ },
+ "santillana": {
+  "bol": [
+   "Tajo",
+   "Santillana"
+  ]
+ },
+ "sierra-brava": {
+  "bol": [
+   "Guadiana",
+   "Sierra Brava"
+  ]
+ },
+ "tentudia": {
+  "bol": [
+   "Guadiana",
+   "Tentudia"
+  ]
+ },
+ "torcon": {
+  "bol": [
+   "Tajo",
+   "Torcón"
+  ]
+ },
+ "torre-abraham": {
+  "bol": [
+   "Guadiana",
+   "Torre de Abrahán"
+  ]
+ },
+ "valdecanas": {
+  "bol": [
+   "Tajo",
+   "Valdecañas"
+  ]
+ },
+ "valdeobispo": {
+  "bol": [
+   "Tajo",
+   "Valdeobispo"
+  ]
+ },
+ "vallehermoso": {
+  "bol": [
+   "Guadiana",
+   "Pto. Vallehermoso"
+  ]
+ },
+ "valmayor": {
+  "bol": [
+   "Tajo",
+   "Valmayor"
+  ]
+ },
+ "valuengo": {
+  "bol": [
+   "Guadiana",
+   "Valuengo"
+  ]
+ },
+ "vega-jabalon": {
+  "bol": [
+   "Guadiana",
+   "Vega del Jabalón"
+  ]
+ },
+ "vicario": {
+  "bol": [
+   "Guadiana",
+   "El Vicario"
+  ]
+ },
+ "villalba": {
+  "bol": [
+   "Guadiana",
+   "Villalba de los Barros"
+  ]
+ },
+ "villar-del-rey": {
+  "bol": [
+   "Guadiana",
+   "Villar del Rey"
+  ]
+ },
+ "zujar": {
+  "bol": [
+   "Guadiana",
+   "Zújar"
+  ]
+ },
+ "arenoso": {
+  "bol": [
+   "Guadalquivir",
+   "Arenoso"
+  ],
+  "gq": "ARENOSO"
+ },
+ "guadalmellato": {
+  "bol": [
+   "Guadalquivir",
+   "Guadalmellato"
+  ],
+  "gq": "GUADALMELLATO"
+ },
+ "guadalen": {
+  "bol": [
+   "Guadalquivir",
+   "Guadalén"
+  ],
+  "gq": "GUADALÉN"
+ },
+ "rumblar": {
+  "bol": [
+   "Guadalquivir",
+   "Rumblar"
+  ],
+  "gq": "RUMBLAR"
+ },
+ "yeguas": {
+  "bol": [
+   "Guadalquivir",
+   "Yeguas"
+  ],
+  "gq": "YEGUAS"
+ },
+ "giribaile": {
+  "bol": [
+   "Guadalquivir",
+   "Giribaile"
+  ],
+  "gq": "GIRIBAILE"
+ },
+ "puente-nuevo": {
+  "bol": [
+   "Guadalquivir",
+   "Puente Nuevo"
+  ],
+  "gq": "PUENTE NUEVO"
+ },
+ "sierra-boyera": {
+  "bol": [
+   "Guadalquivir",
+   "Sierra Boyera"
+  ],
+  "gq": "SIERRA BOYERA"
+ },
+ "montoro": {
+  "bol": [
+   "Guadalquivir",
+   "Montoro"
+  ],
+  "gq": "MONTORO"
+ },
+ "la-fresneda": {
+  "bol": [
+   "Guadalquivir",
+   "Fresneda"
+  ],
+  "gq": "FRESNEDA"
+ },
+ "martin-gonzalo": {
+  "bol": [
+   "Guadalquivir",
+   "Martín Gonzalo"
+  ],
+  "gq": "MARTÍN GONZALO"
+ }
+}
