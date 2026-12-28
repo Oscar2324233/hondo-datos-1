@@ -17,13 +17,15 @@ CABECERA = {'User-Agent': 'hondo-nivel/1 (tarea diaria de la app Hondo; github.c
 FUENTES = {'bol': 'Boletín hidrológico semanal del Ministerio (MITECO)', 'gq': 'Parte diario del SAIH del Guadalquivir'}
 
 
-def baja(url, tope=80_000_000, intentos=3):
+def baja(url, tope=80_000_000, intentos=3, firma=b''):
     for i in range(intentos):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=CABECERA), timeout=120) as r:
                 d = r.read(tope + 1)
             if len(d) > tope:
                 raise RuntimeError('demasiado grande: ' + url)
+            if not d.startswith(firma):
+                raise ValueError('el servidor ha devuelto otra cosa en vez del archivo: ' + url)      # a veces manda una página de error: se reintenta
             return d
         except RuntimeError:
             raise
@@ -78,7 +80,7 @@ def filas_mdb(mdb):
 
 def boletin():
     """{(ámbito, nombre): (fecha, hm3)} con el último dato de cada embalse, y la fecha del boletín más nuevo."""
-    z = zipfile.ZipFile(io.BytesIO(baja(URL_BOL)))
+    z = zipfile.ZipFile(io.BytesIO(baja(URL_BOL, firma=b'PK')))
     nombre = next(n for n in z.namelist() if n.lower().endswith(('.mdb', '.accdb')))
     tmp = tempfile.mkdtemp()
     try:
@@ -107,7 +109,7 @@ def guadalquivir():
     tmp = tempfile.mkdtemp()
     try:
         pdf = os.path.join(tmp, 'p.pdf')
-        open(pdf, 'wb').write(baja(URL_GQ))
+        open(pdf, 'wb').write(baja(URL_GQ, firma=b'%PDF'))
         txt = subprocess.run(['pdftotext', '-layout', pdf, '-'], capture_output=True, text=True, check=True).stdout
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
