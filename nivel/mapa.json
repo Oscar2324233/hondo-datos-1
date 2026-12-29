@@ -604,5 +604,17 @@
    "Guadiana",
    "La Serena"
   ]
+ },
+ "ricobayo": {
+  "bol": [
+   "Duero",
+   "Ricobayo"
+  ]
+ },
+ "almendra": {
+  "bol": [
+   "Duero",
+   "Almendra"
+  ]
  }
 }
