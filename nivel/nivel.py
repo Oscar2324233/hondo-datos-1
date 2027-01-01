@@ -10,6 +10,7 @@ import csv, datetime, io, json, os, re, shutil, subprocess, sys, tempfile, time,
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 SALIDA = os.environ.get('NIVEL_SALIDA', os.path.join(AQUI, '..', 'nivel.json'))
+TODOS = os.path.join(os.path.dirname(os.path.abspath(SALIDA)), 'todos.json')      # todos los embalses del boletín, tengan mapa en la app o no
 MAPA = json.load(open(os.path.join(AQUI, 'mapa.json'), encoding='utf-8'))      # {id del embalse en la app: {"bol": [ámbito, nombre en el boletín], "gq": nombre en el parte del Guadalquivir}}
 URL_BOL = 'https://www.miteco.gob.es/content/dam/miteco/es/agua/temas/evaluacion-de-los-recursos-hidricos/boletin-hidrologico/Historico-de-embalses/BD-Embalses.zip'
 URL_GQ = 'https://www.chguadalquivir.es/saih/Informes/Situacion_Historica_Embalses.pdf'
@@ -86,10 +87,16 @@ def boletin():
     try:
         mdb = z.extract(nombre, tmp)
         corte = (datetime.date.today() - datetime.timedelta(days=75)).isoformat()
-        ult = {}
+        ult, serie = {}, {}
+        hace = (datetime.date.today() - datetime.timedelta(days=440)).isoformat()
         for f in filas_mdb(mdb):
             d = fecha_iso(f.get('FECHA', ''))
-            if not d or d < corte:
+            if not d or d < hace:
+                continue
+            a, c = num(f.get('AGUA_ACTUAL', '')), num(f.get('AGUA_TOTAL', ''))
+            if a is not None and a >= 0 and c:
+                serie.setdefault((str(f.get('AMBITO_NOMBRE', '')).strip(), str(f.get('EMBALSE_NOMBRE', '')).strip()), {})[d] = (a, c)
+            if d < corte:
                 continue
             v = num(f.get('AGUA_ACTUAL', ''))
             if v is None or v < 0:
@@ -101,7 +108,25 @@ def boletin():
         shutil.rmtree(tmp, ignore_errors=True)
     if len(ult) < 200:
         raise RuntimeError('el boletín trae muy pocos embalses: %d' % len(ult))
-    return ult, max(d for d, _ in ult.values())
+    return ult, max(d for d, _ in ult.values()), serie
+
+
+def todos(serie, fb):
+    """todos.json: [cuenca, nombre, capacidad, hm3, hm3 una semana antes, hm3 hace un año, id en la app] de cada embalse del boletín más nuevo."""
+    dia = datetime.date.fromisoformat(fb)
+    ids = {tuple(m['bol']): k for k, m in MAPA.items() if m.get('bol')}
+
+    def cerca(S, dias, margen):      # el dato más próximo a esa fecha; None si no hay ninguno cerca
+        q = [(abs((datetime.date.fromisoformat(d) - dia).days + dias), v[0]) for d, v in S.items()]
+        m = min(q)
+        return round(m[1], 1) if m[0] <= margen else None
+    L = [[k[0], k[1], round(S[fb][1], 1), round(S[fb][0], 1), cerca(S, 7, 2), cerca(S, 364, 5), ids.get(k, '')] for k, S in sorted(serie.items()) if fb in S]
+    if len(L) < 200:
+        raise RuntimeError('muy pocos embalses: %d' % len(L))
+    with open(TODOS + '.tmp', 'w', encoding='utf-8') as f:
+        json.dump({'v': 1, 'f': fb, 'n': FUENTES['bol'], 'e': L}, f, ensure_ascii=False, separators=(',', ':'))
+    os.replace(TODOS + '.tmp', TODOS)
+    print('todos.json:', len(L), 'embalses')
 
 
 def guadalquivir():
@@ -151,7 +176,11 @@ def main():
             E[slug]['z'] = round(z, 2)
 
     try:
-        B, fb = boletin()
+        B, fb, serie = boletin()
+        try:
+            todos(serie, fb)
+        except Exception as e:
+            print('TODOS: se queda el que había:', e)
         n = 0
         for slug, m in MAPA.items():
             k = tuple(m['bol']) if m.get('bol') else None
